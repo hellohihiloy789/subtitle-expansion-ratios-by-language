@@ -1,0 +1,7 @@
+target_language,target_language_name,sample_size_segments,avg_expansion_ratio,min_expansion_ratio,max_expansion_ratio,avg_translated_chars_per_second,high_density_share,rights_basis
+es,Spanish,180,1.158,1.07,1.254,14.61,0.033,internally_authored_demo_script
+de,German,180,1.3,1.184,1.416,16.4,0.311,internally_authored_demo_script
+fr,French,180,1.24,1.137,1.337,15.64,0.156,internally_authored_demo_script
+pt,Portuguese,180,1.2,1.106,1.29,15.14,0.083,internally_authored_demo_script
+zh,Chinese (Simplified),180,0.704,0.641,0.777,8.88,0.0,internally_authored_demo_script
+ja,Japanese,180,0.766,0.689,0.832,9.65,0.0,internally_authored_demo_script

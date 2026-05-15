@@ -1,0 +1,7 @@
+target_language,target_language_name,typical_expansion_behavior,notes
+es,Spanish,moderate expansion,Frequently expands because short English prompts become fuller instructional phrases.
+de,German,high expansion,Compound nouns and precise tutorial wording often widen subtitle strings.
+fr,French,moderate-high expansion,Articles and connective phrasing often add visible length in explanatory speech.
+pt,Portuguese,moderate expansion,Localization for creator and support content often introduces polite or clarifying phrasing.
+zh,Chinese (Simplified),compression,High information density per character often reduces total visible subtitle length.
+ja,Japanese,compression,Subject omission and compact script usage often shorten subtitle blocks.

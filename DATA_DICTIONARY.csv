@@ -1,0 +1,20 @@
+field_name,description,type,example
+segment_id,Unique identifier for each source subtitle segment.,string,SEG0001
+clip_id,Identifier grouping six segments into a notional clip.,string,clip_001
+domain,Content family represented by the internally authored demo script.,string,product_tutorial
+platform_context,Primary publishing context used for timing assumptions.,string,TikTok
+source_language,Language of the source segment.,string,en
+target_language,Target language code for the measurement row.,string,de
+target_language_name,Human-readable target language name.,string,German
+source_text,Internally authored English segment used as the basis for the measurement.,string,Here the speaker walks through voice selection while keeping the sentence compact for subtitle timing.
+source_char_count,Visible character count in the source segment.,integer,132
+translated_char_count,Visible character count in the translated subtitle string.,integer,161
+expansion_ratio,translated_char_count divided by source_char_count.,number,1.220
+source_word_count,Approximate token count in the source segment.,integer,20
+translated_word_count_est,Estimated token count for the translated segment.,integer,22
+source_duration_seconds,Approximate on-screen duration for the source segment.,number,10.24
+translated_chars_per_second,translated_char_count divided by source_duration_seconds.,number,15.72
+readability_band,Heuristic density band for subtitle readability.,string,review
+timing_risk_band,Heuristic risk label derived from ratio distance from 1.0.,string,medium
+measurement_type,Type of metric reported in this release.,string,subtitle_length_ratio
+rights_basis,Rights statement for the underlying text unit.,string,internally_authored_demo_script

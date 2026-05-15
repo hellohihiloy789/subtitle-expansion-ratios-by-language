@@ -1,0 +1,1081 @@
+segment_id,clip_id,domain,platform_context,source_language,target_language,target_language_name,source_char_count,translated_char_count,expansion_ratio,source_word_count,translated_word_count_est,source_duration_seconds,translated_chars_per_second,readability_band,timing_risk_band,measurement_type,rights_basis
+SEG0001,clip_001,creator_education,YouTube long-form,en,es,Spanish,174,198,1.138,27,30,12.83,15.43,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0001,clip_001,creator_education,YouTube long-form,en,de,German,174,233,1.341,27,28,12.83,18.16,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0001,clip_001,creator_education,YouTube long-form,en,fr,French,174,224,1.286,27,29,12.83,17.46,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0001,clip_001,creator_education,YouTube long-form,en,pt,Portuguese,174,215,1.233,27,28,12.83,16.76,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0001,clip_001,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,125,0.72,27,16,12.83,9.74,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0001,clip_001,creator_education,YouTube long-form,en,ja,Japanese,174,140,0.803,27,16,12.83,10.91,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,es,Spanish,210,242,1.153,33,37,14.58,16.6,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,de,German,210,267,1.273,33,33,14.58,18.31,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,fr,French,210,265,1.264,33,35,14.58,18.18,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,248,1.181,33,35,14.58,17.01,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,154,0.731,33,18,14.58,10.56,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0002,clip_001,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,156,0.743,33,20,14.58,10.7,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,es,Spanish,224,258,1.154,34,37,21.6,11.94,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,de,German,224,280,1.252,34,34,21.6,12.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,fr,French,224,271,1.209,34,37,21.6,12.55,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,pt,Portuguese,224,269,1.2,34,35,21.6,12.45,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,157,0.701,34,20,21.6,7.27,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0003,clip_001,ecommerce_demo,TikTok,en,ja,Japanese,224,170,0.757,34,20,21.6,7.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,es,Spanish,189,235,1.242,28,30,18.49,12.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,de,German,189,261,1.381,28,28,18.49,14.12,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,fr,French,189,245,1.294,28,31,18.49,13.25,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,239,1.265,28,30,18.49,12.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,137,0.724,28,17,18.49,7.41,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0004,clip_001,product_tutorial,Webinar excerpt,en,ja,Japanese,189,157,0.832,28,17,18.49,8.49,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,es,Spanish,182,217,1.194,28,31,12.32,17.61,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,de,German,182,242,1.331,28,30,12.32,19.64,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,fr,French,182,233,1.282,28,31,12.32,18.91,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,pt,Portuguese,182,216,1.189,28,30,12.32,17.53,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,zh,Chinese (Simplified),182,134,0.735,28,16,12.32,10.88,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0005,clip_001,customer_support,Help center video,en,ja,Japanese,182,140,0.771,28,17,12.32,11.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,es,Spanish,201,231,1.149,31,34,17.23,13.41,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,de,German,201,269,1.337,31,33,17.23,15.61,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,fr,French,201,251,1.247,31,35,17.23,14.57,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,228,1.132,31,34,17.23,13.23,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,148,0.735,31,18,17.23,8.59,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0006,clip_001,travel_storytelling,Instagram Reels,en,ja,Japanese,201,141,0.702,31,18,17.23,8.18,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,es,Spanish,189,212,1.122,28,31,17.02,12.46,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,de,German,189,240,1.271,28,29,17.02,14.1,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,fr,French,189,222,1.172,28,31,17.02,13.04,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,pt,Portuguese,189,228,1.206,28,29,17.02,13.4,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,129,0.681,28,15,17.02,7.58,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0007,clip_002,creator_education,YouTube long-form,en,ja,Japanese,189,136,0.719,28,18,17.02,7.99,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,es,Spanish,189,213,1.129,29,32,15.13,14.08,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,de,German,189,240,1.269,29,31,15.13,15.86,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,fr,French,189,225,1.19,29,32,15.13,14.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,222,1.173,29,31,15.13,14.67,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,129,0.684,29,16,15.13,8.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0008,clip_002,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,143,0.755,29,18,15.13,9.45,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,es,Spanish,209,230,1.1,33,37,16.41,14.02,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,de,German,209,257,1.231,33,34,16.41,15.66,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,fr,French,209,251,1.2,33,36,16.41,15.3,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,pt,Portuguese,209,245,1.174,33,35,16.41,14.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,142,0.68,33,19,16.41,8.65,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0009,clip_002,ecommerce_demo,TikTok,en,ja,Japanese,209,151,0.721,33,20,16.41,9.2,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,es,Spanish,210,260,1.24,32,35,15.44,16.84,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,de,German,210,294,1.401,32,32,15.44,19.04,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,fr,French,210,270,1.284,32,36,15.44,17.49,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,257,1.225,32,34,15.44,16.65,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,148,0.704,32,17,15.44,9.59,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0010,clip_002,product_tutorial,Webinar excerpt,en,ja,Japanese,210,173,0.824,32,20,15.44,11.2,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,es,Spanish,197,245,1.242,29,32,15.15,16.17,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,de,German,197,276,1.399,29,30,15.15,18.22,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,fr,French,197,258,1.312,29,33,15.15,17.03,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,pt,Portuguese,197,238,1.21,29,32,15.15,15.71,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,zh,Chinese (Simplified),197,143,0.728,29,17,15.15,9.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0011,clip_002,customer_support,Help center video,en,ja,Japanese,197,148,0.752,29,19,15.15,9.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,es,Spanish,180,202,1.123,27,30,14.17,14.26,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,de,German,180,222,1.233,27,28,14.17,15.67,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,fr,French,180,225,1.251,27,30,14.17,15.88,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,215,1.196,27,29,14.17,15.17,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,134,0.744,27,14,14.17,9.46,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0012,clip_002,travel_storytelling,Instagram Reels,en,ja,Japanese,180,141,0.785,27,15,14.17,9.95,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,es,Spanish,174,209,1.203,27,29,12.72,16.43,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,de,German,174,234,1.344,27,28,12.72,18.4,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,fr,French,174,213,1.227,27,29,12.72,16.75,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,pt,Portuguese,174,215,1.238,27,29,12.72,16.9,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,132,0.759,27,15,12.72,10.38,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0013,clip_003,creator_education,YouTube long-form,en,ja,Japanese,174,131,0.755,27,18,12.72,10.3,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,es,Spanish,210,243,1.155,33,36,18.42,13.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,de,German,210,276,1.316,33,35,18.42,14.98,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,fr,French,210,267,1.271,33,35,18.42,14.5,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,235,1.12,33,35,18.42,12.76,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,135,0.641,33,19,18.42,7.33,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0014,clip_003,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,153,0.727,33,20,18.42,8.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,es,Spanish,224,256,1.145,34,37,18.14,14.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,de,German,224,297,1.324,34,35,18.14,16.37,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,fr,French,224,276,1.231,34,36,18.14,15.21,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,pt,Portuguese,224,281,1.255,34,37,18.14,15.49,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,155,0.694,34,20,18.14,8.54,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0015,clip_003,ecommerce_demo,TikTok,en,ja,Japanese,224,167,0.747,34,22,18.14,9.21,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,es,Spanish,189,222,1.177,28,30,13.22,16.79,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,de,German,189,247,1.306,28,30,13.22,18.68,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,fr,French,189,235,1.244,28,30,13.22,17.78,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,241,1.273,28,30,13.22,18.23,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,129,0.683,28,16,13.22,9.76,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0016,clip_003,product_tutorial,Webinar excerpt,en,ja,Japanese,189,156,0.826,28,17,13.22,11.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,es,Spanish,182,220,1.211,28,29,13.44,16.37,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,de,German,182,233,1.282,28,28,13.44,17.34,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,fr,French,182,226,1.241,28,30,13.44,16.82,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,pt,Portuguese,182,217,1.192,28,30,13.44,16.15,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,zh,Chinese (Simplified),182,128,0.704,28,17,13.44,9.52,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0017,clip_003,customer_support,Help center video,en,ja,Japanese,182,144,0.789,28,18,13.44,10.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,es,Spanish,201,218,1.085,31,34,15.49,14.07,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,de,German,201,254,1.263,31,32,15.49,16.4,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,fr,French,201,245,1.217,31,33,15.49,15.82,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,234,1.162,31,33,15.49,15.11,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,144,0.718,31,17,15.49,9.3,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0018,clip_003,travel_storytelling,Instagram Reels,en,ja,Japanese,201,147,0.733,31,19,15.49,9.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,es,Spanish,189,210,1.11,28,30,17.53,11.98,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,de,German,189,259,1.369,28,29,17.53,14.77,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,fr,French,189,222,1.173,28,31,17.53,12.66,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,pt,Portuguese,189,220,1.165,28,31,17.53,12.55,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,132,0.696,28,15,17.53,7.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0019,clip_004,creator_education,YouTube long-form,en,ja,Japanese,189,135,0.714,28,16,17.53,7.7,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,es,Spanish,189,210,1.112,29,32,13.02,16.13,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,de,German,189,253,1.338,29,30,13.02,19.43,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,fr,French,189,231,1.222,29,33,13.02,17.74,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,230,1.217,29,30,13.02,17.67,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,137,0.725,29,17,13.02,10.52,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0020,clip_004,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,148,0.781,29,19,13.02,11.37,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,es,Spanish,209,232,1.109,33,36,20.09,11.55,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,de,German,209,267,1.276,33,34,20.09,13.29,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,fr,French,209,263,1.257,33,36,20.09,13.09,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,pt,Portuguese,209,255,1.22,33,35,20.09,12.69,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,155,0.743,33,19,20.09,7.72,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0021,clip_004,ecommerce_demo,TikTok,en,ja,Japanese,209,162,0.777,33,20,20.09,8.06,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,es,Spanish,210,261,1.241,32,35,15.08,17.31,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,de,German,210,293,1.394,32,33,15.08,19.43,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,fr,French,210,278,1.324,32,35,15.08,18.44,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,253,1.205,32,35,15.08,16.78,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,163,0.777,32,17,15.08,10.81,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0022,clip_004,product_tutorial,Webinar excerpt,en,ja,Japanese,210,173,0.823,32,19,15.08,11.47,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,es,Spanish,197,227,1.154,29,32,18.09,12.55,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,de,German,197,247,1.255,29,30,18.09,13.65,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,fr,French,197,245,1.244,29,31,18.09,13.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,pt,Portuguese,197,252,1.278,29,31,18.09,13.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,zh,Chinese (Simplified),197,137,0.694,29,16,18.09,7.57,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0023,clip_004,customer_support,Help center video,en,ja,Japanese,197,158,0.802,29,19,18.09,8.73,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,es,Spanish,180,212,1.175,27,30,14.4,14.72,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,de,German,180,234,1.3,27,27,14.4,16.25,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,fr,French,180,206,1.147,27,30,14.4,14.31,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,217,1.208,27,29,14.4,15.07,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,134,0.742,27,16,14.4,9.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0024,clip_004,travel_storytelling,Instagram Reels,en,ja,Japanese,180,141,0.783,27,17,14.4,9.79,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,es,Spanish,174,203,1.164,27,30,13.02,15.59,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,de,German,174,232,1.333,27,29,13.02,17.82,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,fr,French,174,221,1.268,27,31,13.02,16.97,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,pt,Portuguese,174,205,1.18,27,29,13.02,15.75,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,119,0.683,27,15,13.02,9.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0025,clip_005,creator_education,YouTube long-form,en,ja,Japanese,174,127,0.73,27,17,13.02,9.75,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,es,Spanish,210,235,1.118,33,35,16.58,14.17,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,de,German,210,251,1.196,33,33,16.58,15.14,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,fr,French,210,258,1.229,33,37,16.58,15.56,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,249,1.187,33,34,16.58,15.02,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,141,0.672,33,18,16.58,8.5,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0026,clip_005,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,145,0.689,33,20,16.58,8.75,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,es,Spanish,224,270,1.205,34,38,21.84,12.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,de,German,224,306,1.364,34,36,21.84,14.01,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,fr,French,224,283,1.264,34,37,21.84,12.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,pt,Portuguese,224,276,1.232,34,36,21.84,12.64,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,156,0.695,34,20,21.84,7.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0027,clip_005,ecommerce_demo,TikTok,en,ja,Japanese,224,172,0.77,34,21,21.84,7.88,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,es,Spanish,189,236,1.248,28,30,16.98,13.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,de,German,189,261,1.383,28,29,16.98,15.37,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,fr,French,189,250,1.325,28,32,16.98,14.72,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,224,1.184,28,30,16.98,13.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,142,0.752,28,17,16.98,8.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0028,clip_005,product_tutorial,Webinar excerpt,en,ja,Japanese,189,156,0.826,28,17,16.98,9.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,es,Spanish,182,217,1.194,28,31,14.99,14.48,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,de,German,182,252,1.384,28,28,14.99,16.81,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,fr,French,182,234,1.283,28,30,14.99,15.61,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,pt,Portuguese,182,214,1.176,28,30,14.99,14.28,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,zh,Chinese (Simplified),182,140,0.771,28,16,14.99,9.34,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0029,clip_005,customer_support,Help center video,en,ja,Japanese,182,146,0.8,28,18,14.99,9.74,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,es,Spanish,201,220,1.096,31,34,17.41,12.64,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,de,German,201,260,1.293,31,31,17.41,14.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,fr,French,201,244,1.212,31,33,17.41,14.01,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,235,1.167,31,35,17.41,13.5,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,131,0.651,31,18,17.41,7.52,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0030,clip_005,travel_storytelling,Instagram Reels,en,ja,Japanese,201,147,0.732,31,18,17.41,8.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,es,Spanish,189,209,1.104,28,30,17.63,11.85,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,de,German,189,238,1.26,28,30,17.63,13.5,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,fr,French,189,233,1.231,28,32,17.63,13.22,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,pt,Portuguese,189,228,1.206,28,31,17.63,12.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,143,0.755,28,16,17.63,8.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0031,clip_006,creator_education,YouTube long-form,en,ja,Japanese,189,151,0.801,28,18,17.63,8.56,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,es,Spanish,189,202,1.07,29,32,17.57,11.5,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,de,German,189,252,1.332,29,31,17.57,14.34,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,fr,French,189,228,1.206,29,33,17.57,12.98,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,229,1.209,29,32,17.57,13.03,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,139,0.735,29,16,17.57,7.91,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0032,clip_006,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,148,0.781,29,17,17.57,8.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,es,Spanish,209,253,1.211,33,35,15.41,16.42,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,de,German,209,264,1.263,33,34,15.41,17.13,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,fr,French,209,271,1.297,33,37,15.41,17.59,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,pt,Portuguese,209,248,1.188,33,36,15.41,16.09,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,140,0.669,33,19,15.41,9.09,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0033,clip_006,ecommerce_demo,TikTok,en,ja,Japanese,209,159,0.76,33,19,15.41,10.32,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,es,Spanish,210,243,1.157,32,34,16.53,14.7,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,de,German,210,275,1.31,32,33,16.53,16.64,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,fr,French,210,281,1.337,32,36,16.53,17.0,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,259,1.231,32,34,16.53,15.67,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,153,0.728,32,19,16.53,9.26,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0034,clip_006,product_tutorial,Webinar excerpt,en,ja,Japanese,210,165,0.784,32,18,16.53,9.98,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,es,Spanish,197,227,1.153,29,31,15.96,14.22,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,de,German,197,248,1.259,29,30,15.96,15.54,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,fr,French,197,255,1.292,29,31,15.96,15.98,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,pt,Portuguese,197,245,1.246,29,32,15.96,15.35,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,zh,Chinese (Simplified),197,147,0.745,29,15,15.96,9.21,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0035,clip_006,customer_support,Help center video,en,ja,Japanese,197,161,0.816,29,18,15.96,10.09,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,es,Spanish,180,194,1.078,27,30,17.42,11.14,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,de,German,180,225,1.25,27,28,17.42,12.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,fr,French,180,224,1.243,27,30,17.42,12.86,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,206,1.143,27,29,17.42,11.83,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,124,0.687,27,16,17.42,7.12,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0036,clip_006,travel_storytelling,Instagram Reels,en,ja,Japanese,180,142,0.791,27,18,17.42,8.15,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,es,Spanish,174,192,1.103,27,30,12.7,15.12,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,de,German,174,216,1.24,27,28,12.7,17.01,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,fr,French,174,204,1.172,27,30,12.7,16.06,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,pt,Portuguese,174,213,1.225,27,29,12.7,16.77,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,119,0.686,27,16,12.7,9.37,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0037,clip_007,creator_education,YouTube long-form,en,ja,Japanese,174,132,0.758,27,16,12.7,10.39,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,es,Spanish,210,232,1.106,33,36,14.23,16.3,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,de,German,210,279,1.328,33,35,14.23,19.61,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,fr,French,210,255,1.212,33,36,14.23,17.92,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,247,1.176,33,35,14.23,17.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,149,0.709,33,18,14.23,10.47,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0038,clip_007,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,159,0.755,33,20,14.23,11.17,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,es,Spanish,224,267,1.194,34,37,16.53,16.15,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,de,German,224,285,1.273,34,34,16.53,17.24,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,fr,French,224,265,1.184,34,38,16.53,16.03,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,pt,Portuguese,224,280,1.251,34,37,16.53,16.94,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,162,0.721,34,21,16.53,9.8,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0039,clip_007,ecommerce_demo,TikTok,en,ja,Japanese,224,166,0.743,34,20,16.53,10.04,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,es,Spanish,189,215,1.14,28,29,15.23,14.12,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,de,German,189,247,1.308,28,29,15.23,16.22,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,fr,French,189,251,1.326,28,30,15.23,16.48,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,241,1.277,28,31,15.23,15.82,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,137,0.726,28,16,15.23,9.0,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0040,clip_007,product_tutorial,Webinar excerpt,en,ja,Japanese,189,154,0.816,28,17,15.23,10.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,es,Spanish,182,211,1.16,28,30,13.51,15.62,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,de,German,182,230,1.262,28,30,13.51,17.02,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,fr,French,182,226,1.24,28,32,13.51,16.73,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,pt,Portuguese,182,221,1.216,28,29,13.51,16.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,zh,Chinese (Simplified),182,128,0.706,28,17,13.51,9.47,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0041,clip_007,customer_support,Help center video,en,ja,Japanese,182,139,0.766,28,17,13.51,10.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,es,Spanish,201,227,1.131,31,33,15.35,14.79,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,de,German,201,272,1.352,31,33,15.35,17.72,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,fr,French,201,258,1.282,31,34,15.35,16.81,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,243,1.211,31,34,15.35,15.83,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,147,0.73,31,19,15.35,9.58,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0042,clip_007,travel_storytelling,Instagram Reels,en,ja,Japanese,201,145,0.72,31,20,15.35,9.45,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,es,Spanish,189,229,1.211,28,30,17.46,13.12,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,de,German,189,253,1.341,28,30,17.46,14.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,fr,French,189,235,1.242,28,30,17.46,13.46,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,pt,Portuguese,189,225,1.192,28,31,17.46,12.89,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,143,0.758,28,16,17.46,8.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0043,clip_008,creator_education,YouTube long-form,en,ja,Japanese,189,149,0.791,28,16,17.46,8.53,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,es,Spanish,189,223,1.178,29,33,14.85,15.02,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,de,German,189,224,1.184,29,30,14.85,15.08,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,fr,French,189,234,1.24,29,32,14.85,15.76,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,225,1.192,29,30,14.85,15.15,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,135,0.716,29,16,14.85,9.09,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0044,clip_008,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,147,0.778,29,17,14.85,9.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,es,Spanish,209,239,1.144,33,36,16.04,14.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,de,German,209,258,1.236,33,34,16.04,16.08,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,fr,French,209,266,1.273,33,35,16.04,16.58,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,pt,Portuguese,209,259,1.241,33,35,16.04,16.15,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,138,0.662,33,19,16.04,8.6,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0045,clip_008,ecommerce_demo,TikTok,en,ja,Japanese,209,154,0.738,33,21,16.04,9.6,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,es,Spanish,210,245,1.168,32,35,18.96,12.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,de,German,210,280,1.334,32,32,18.96,14.77,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,fr,French,210,262,1.246,32,34,18.96,13.82,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,253,1.205,32,34,18.96,13.34,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,148,0.704,32,18,18.96,7.81,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0046,clip_008,product_tutorial,Webinar excerpt,en,ja,Japanese,210,169,0.805,32,19,18.96,8.91,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,es,Spanish,197,226,1.145,29,32,17.26,13.09,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,de,German,197,269,1.368,29,29,17.26,15.59,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,fr,French,197,242,1.23,29,33,17.26,14.02,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,pt,Portuguese,197,246,1.25,29,31,17.26,14.25,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,zh,Chinese (Simplified),197,135,0.685,29,17,17.26,7.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0047,clip_008,customer_support,Help center video,en,ja,Japanese,197,145,0.736,29,17,17.26,8.4,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,es,Spanish,180,215,1.192,27,29,15.43,13.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,de,German,180,238,1.323,27,28,15.43,15.42,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,fr,French,180,231,1.282,27,30,15.43,14.97,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,220,1.222,27,30,15.43,14.26,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,129,0.715,27,16,15.43,8.36,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0048,clip_008,travel_storytelling,Instagram Reels,en,ja,Japanese,180,130,0.722,27,16,15.43,8.43,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,es,Spanish,174,193,1.111,27,30,14.63,13.19,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,de,German,174,216,1.243,27,27,14.63,14.76,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,fr,French,174,213,1.223,27,29,14.63,14.56,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,pt,Portuguese,174,219,1.259,27,30,14.63,14.97,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,120,0.687,27,14,14.63,8.2,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0049,clip_009,creator_education,YouTube long-form,en,ja,Japanese,174,129,0.743,27,16,14.63,8.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,es,Spanish,210,237,1.127,33,36,18.07,13.12,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,de,German,210,264,1.257,33,34,18.07,14.61,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,fr,French,210,259,1.234,33,37,18.07,14.33,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,251,1.196,33,37,18.07,13.89,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,141,0.673,33,18,18.07,7.8,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0050,clip_009,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,159,0.759,33,19,18.07,8.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,es,Spanish,224,273,1.219,34,37,15.34,17.8,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,de,German,224,291,1.298,34,36,15.34,18.97,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,fr,French,224,289,1.288,34,38,15.34,18.84,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,pt,Portuguese,224,274,1.224,34,36,15.34,17.86,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,162,0.725,34,19,15.34,10.56,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0051,clip_009,ecommerce_demo,TikTok,en,ja,Japanese,224,173,0.773,34,20,15.34,11.28,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,es,Spanish,189,220,1.162,28,30,13.25,16.6,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,de,German,189,265,1.4,28,29,13.25,20.0,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,fr,French,189,246,1.301,28,30,13.25,18.57,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,236,1.251,28,29,13.25,17.81,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,136,0.719,28,16,13.25,10.26,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0052,clip_009,product_tutorial,Webinar excerpt,en,ja,Japanese,189,146,0.775,28,17,13.25,11.02,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,es,Spanish,182,216,1.189,28,31,14.62,14.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,de,German,182,232,1.275,28,29,14.62,15.87,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,fr,French,182,237,1.3,28,30,14.62,16.21,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,pt,Portuguese,182,216,1.188,28,30,14.62,14.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,zh,Chinese (Simplified),182,140,0.767,28,15,14.62,9.58,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0053,clip_009,customer_support,Help center video,en,ja,Japanese,182,144,0.79,28,18,14.62,9.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,es,Spanish,201,233,1.161,31,35,18.28,12.75,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,de,German,201,260,1.294,31,31,18.28,14.22,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,fr,French,201,248,1.233,31,35,18.28,13.57,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,227,1.127,31,33,18.28,12.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,139,0.694,31,17,18.28,7.6,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0054,clip_009,travel_storytelling,Instagram Reels,en,ja,Japanese,201,146,0.724,31,18,18.28,7.99,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,es,Spanish,189,230,1.215,28,30,13.09,17.57,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,de,German,189,232,1.228,28,28,13.09,17.72,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,fr,French,189,231,1.224,28,30,13.09,17.65,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,pt,Portuguese,189,227,1.203,28,31,13.09,17.34,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,126,0.667,28,15,13.09,9.63,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0055,clip_010,creator_education,YouTube long-form,en,ja,Japanese,189,151,0.801,28,17,13.09,11.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,es,Spanish,189,221,1.171,29,32,13.4,16.49,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,de,German,189,235,1.246,29,29,13.4,17.54,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,fr,French,189,219,1.157,29,32,13.4,16.34,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,226,1.196,29,32,13.4,16.87,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,121,0.642,29,16,13.4,9.03,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0056,clip_010,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,138,0.728,29,18,13.4,10.3,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,es,Spanish,209,231,1.107,33,36,20.34,11.36,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,de,German,209,257,1.228,33,35,20.34,12.64,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,fr,French,209,273,1.306,33,37,20.34,13.42,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,pt,Portuguese,209,244,1.166,33,36,20.34,12.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,138,0.662,33,18,20.34,6.78,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0057,clip_010,ecommerce_demo,TikTok,en,ja,Japanese,209,169,0.808,33,21,20.34,8.31,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,es,Spanish,210,245,1.167,32,34,15.06,16.27,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,de,German,210,277,1.321,32,32,15.06,18.39,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,fr,French,210,264,1.259,32,35,15.06,17.53,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,258,1.228,32,34,15.06,17.13,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,161,0.765,32,19,15.06,10.69,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0058,clip_010,product_tutorial,Webinar excerpt,en,ja,Japanese,210,172,0.817,32,19,15.06,11.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,es,Spanish,197,236,1.196,29,32,19.2,12.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,de,German,197,272,1.381,29,29,19.2,14.17,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,fr,French,197,254,1.289,29,32,19.2,13.23,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,pt,Portuguese,197,243,1.236,29,32,19.2,12.66,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,zh,Chinese (Simplified),197,134,0.679,29,16,19.2,6.98,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0059,clip_010,customer_support,Help center video,en,ja,Japanese,197,158,0.803,29,18,19.2,8.23,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,es,Spanish,180,210,1.167,27,29,12.75,16.47,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,de,German,180,242,1.345,27,29,12.75,18.98,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,fr,French,180,223,1.239,27,30,12.75,17.49,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,216,1.199,27,28,12.75,16.94,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,120,0.667,27,16,12.75,9.41,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0060,clip_010,travel_storytelling,Instagram Reels,en,ja,Japanese,180,134,0.743,27,16,12.75,10.51,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,es,Spanish,174,192,1.102,27,30,13.45,14.28,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,de,German,174,221,1.271,27,28,13.45,16.43,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,fr,French,174,225,1.293,27,30,13.45,16.73,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,pt,Portuguese,174,218,1.252,27,28,13.45,16.21,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,130,0.747,27,16,13.45,9.67,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0061,clip_011,creator_education,YouTube long-form,en,ja,Japanese,174,133,0.762,27,16,13.45,9.89,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,es,Spanish,210,227,1.08,33,36,14.52,15.63,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,de,German,210,278,1.326,33,33,14.52,19.15,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,fr,French,210,245,1.166,33,36,14.52,16.87,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,255,1.212,33,36,14.52,17.56,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,138,0.659,33,19,14.52,9.5,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0062,clip_011,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,164,0.78,33,20,14.52,11.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,es,Spanish,224,272,1.215,34,36,17.07,15.93,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,de,German,224,276,1.23,34,35,17.07,16.17,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,fr,French,224,271,1.212,34,38,17.07,15.88,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,pt,Portuguese,224,269,1.201,34,37,17.07,15.76,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,155,0.694,34,20,17.07,9.08,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0063,clip_011,ecommerce_demo,TikTok,en,ja,Japanese,224,160,0.713,34,22,17.07,9.37,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,es,Spanish,189,237,1.252,28,31,17.39,13.63,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,de,German,189,244,1.292,28,28,17.39,14.03,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,fr,French,189,235,1.245,28,32,17.39,13.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,241,1.276,28,30,17.39,13.86,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,131,0.691,28,15,17.39,7.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0064,clip_011,product_tutorial,Webinar excerpt,en,ja,Japanese,189,153,0.811,28,16,17.39,8.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,es,Spanish,182,213,1.17,28,31,14.42,14.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,de,German,182,245,1.348,28,29,14.42,16.99,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,fr,French,182,218,1.196,28,32,14.42,15.12,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,pt,Portuguese,182,214,1.174,28,30,14.42,14.84,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,zh,Chinese (Simplified),182,140,0.768,28,16,14.42,9.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0065,clip_011,customer_support,Help center video,en,ja,Japanese,182,134,0.738,28,18,14.42,9.29,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,es,Spanish,201,225,1.117,31,35,14.07,15.99,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,de,German,201,245,1.218,31,32,14.07,17.41,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,fr,French,201,240,1.193,31,35,14.07,17.06,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,246,1.224,31,32,14.07,17.48,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,131,0.654,31,18,14.07,9.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0066,clip_011,travel_storytelling,Instagram Reels,en,ja,Japanese,201,151,0.75,31,18,14.07,10.73,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,es,Spanish,189,209,1.108,28,30,15.76,13.26,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,de,German,189,236,1.251,28,29,15.76,14.97,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,fr,French,189,226,1.198,28,30,15.76,14.34,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,pt,Portuguese,189,234,1.24,28,29,15.76,14.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,138,0.731,28,16,15.76,8.76,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0067,clip_012,creator_education,YouTube long-form,en,ja,Japanese,189,153,0.808,28,17,15.76,9.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,es,Spanish,189,215,1.139,29,31,14.48,14.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,de,German,189,246,1.299,29,29,14.48,16.99,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,fr,French,189,225,1.189,29,32,14.48,15.54,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,217,1.15,29,32,14.48,14.99,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,133,0.703,29,16,14.48,9.19,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0068,clip_012,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,136,0.721,29,17,14.48,9.39,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,es,Spanish,209,252,1.207,33,37,17.67,14.26,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,de,German,209,263,1.259,33,34,17.67,14.88,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,fr,French,209,261,1.25,33,35,17.67,14.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,pt,Portuguese,209,253,1.211,33,37,17.67,14.32,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,140,0.669,33,18,17.67,7.92,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0069,clip_012,ecommerce_demo,TikTok,en,ja,Japanese,209,161,0.771,33,20,17.67,9.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,es,Spanish,210,257,1.225,32,34,15.84,16.22,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,de,German,210,287,1.367,32,33,15.84,18.12,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,fr,French,210,260,1.237,32,34,15.84,16.41,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,253,1.203,32,35,15.84,15.97,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,144,0.685,32,17,15.84,9.09,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0070,clip_012,product_tutorial,Webinar excerpt,en,ja,Japanese,210,166,0.792,32,20,15.84,10.48,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,es,Spanish,197,242,1.228,29,30,16.68,14.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,de,German,197,257,1.307,29,29,16.68,15.41,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,fr,French,197,236,1.2,29,33,16.68,14.15,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,pt,Portuguese,197,234,1.188,29,30,16.68,14.03,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,zh,Chinese (Simplified),197,143,0.724,29,16,16.68,8.57,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0071,clip_012,customer_support,Help center video,en,ja,Japanese,197,160,0.813,29,19,16.68,9.59,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,es,Spanish,180,198,1.101,27,28,15.73,12.59,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,de,German,180,220,1.224,27,27,15.73,13.99,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,fr,French,180,223,1.24,27,29,15.73,14.18,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,213,1.184,27,29,15.73,13.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,117,0.649,27,15,15.73,7.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0072,clip_012,travel_storytelling,Instagram Reels,en,ja,Japanese,180,131,0.73,27,16,15.73,8.33,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,es,Spanish,174,194,1.117,27,30,17.02,11.4,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,de,German,174,213,1.224,27,28,17.02,12.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,fr,French,174,211,1.211,27,30,17.02,12.4,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,pt,Portuguese,174,209,1.199,27,30,17.02,12.28,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,116,0.667,27,15,17.02,6.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0073,clip_013,creator_education,YouTube long-form,en,ja,Japanese,174,125,0.717,27,17,17.02,7.34,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,es,Spanish,210,247,1.176,33,37,14.55,16.98,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,de,German,210,268,1.278,33,33,14.55,18.42,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,fr,French,210,242,1.151,33,35,14.55,16.63,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,247,1.175,33,36,14.55,16.98,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,139,0.664,33,19,14.55,9.55,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0074,clip_013,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,160,0.761,33,20,14.55,11.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,es,Spanish,224,247,1.104,34,38,17.24,14.33,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,de,German,224,274,1.223,34,36,17.24,15.89,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,fr,French,224,293,1.31,34,38,17.24,17.0,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,pt,Portuguese,224,281,1.255,34,37,17.24,16.3,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,167,0.747,34,20,17.24,9.69,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0075,clip_013,ecommerce_demo,TikTok,en,ja,Japanese,224,160,0.714,34,21,17.24,9.28,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,es,Spanish,189,223,1.181,28,31,13.22,16.87,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,de,German,189,245,1.296,28,28,13.22,18.53,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,fr,French,189,239,1.266,28,31,13.22,18.08,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,243,1.288,28,31,13.22,18.38,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,137,0.725,28,16,13.22,10.36,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0076,clip_013,product_tutorial,Webinar excerpt,en,ja,Japanese,189,142,0.753,28,16,13.22,10.74,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,es,Spanish,182,216,1.187,28,31,13.59,15.89,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,de,German,182,237,1.3,28,29,13.59,17.44,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,fr,French,182,229,1.259,28,31,13.59,16.85,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,pt,Portuguese,182,218,1.196,28,30,13.59,16.04,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,zh,Chinese (Simplified),182,141,0.774,28,16,13.59,10.38,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0077,clip_013,customer_support,Help center video,en,ja,Japanese,182,145,0.798,28,16,13.59,10.67,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,es,Spanish,201,240,1.194,31,34,17.3,13.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,de,German,201,263,1.306,31,32,17.3,15.2,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,fr,French,201,243,1.209,31,33,17.3,14.05,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,225,1.119,31,35,17.3,13.01,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,131,0.653,31,19,17.3,7.57,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0078,clip_013,travel_storytelling,Instagram Reels,en,ja,Japanese,201,154,0.767,31,19,17.3,8.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,es,Spanish,189,219,1.159,28,31,17.96,12.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,de,German,189,250,1.322,28,28,17.96,13.92,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,fr,French,189,222,1.176,28,31,17.96,12.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,pt,Portuguese,189,223,1.179,28,29,17.96,12.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,139,0.736,28,17,17.96,7.74,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0079,clip_014,creator_education,YouTube long-form,en,ja,Japanese,189,143,0.759,28,16,17.96,7.96,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,es,Spanish,189,202,1.071,29,32,12.87,15.7,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,de,German,189,253,1.338,29,30,12.87,19.66,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,fr,French,189,225,1.188,29,31,12.87,17.48,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,215,1.14,29,31,12.87,16.71,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,122,0.647,29,16,12.87,9.48,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0080,clip_014,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,144,0.764,29,18,12.87,11.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,es,Spanish,209,234,1.119,33,36,14.51,16.13,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,de,German,209,279,1.335,33,34,14.51,19.23,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,fr,French,209,254,1.214,33,37,14.51,17.51,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,pt,Portuguese,209,249,1.192,33,35,14.51,17.16,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,147,0.702,33,19,14.51,10.13,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0081,clip_014,ecommerce_demo,TikTok,en,ja,Japanese,209,161,0.769,33,21,14.51,11.1,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,es,Spanish,210,261,1.243,32,34,14.63,17.84,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,de,German,210,293,1.394,32,32,14.63,20.03,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,fr,French,210,257,1.225,32,34,14.63,17.57,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,248,1.181,32,34,14.63,16.95,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,148,0.706,32,19,14.63,10.12,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0082,clip_014,product_tutorial,Webinar excerpt,en,ja,Japanese,210,175,0.831,32,21,14.63,11.96,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,es,Spanish,197,238,1.207,29,31,16.51,14.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,de,German,197,260,1.322,29,29,16.51,15.75,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,fr,French,197,248,1.257,29,32,16.51,15.02,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,pt,Portuguese,197,233,1.182,29,30,16.51,14.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,zh,Chinese (Simplified),197,148,0.749,29,16,16.51,8.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0083,clip_014,customer_support,Help center video,en,ja,Japanese,197,161,0.818,29,19,16.51,9.75,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,es,Spanish,180,208,1.155,27,30,13.94,14.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,de,German,180,215,1.197,27,28,13.94,15.42,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,fr,French,180,214,1.191,27,29,13.94,15.35,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,222,1.234,27,30,13.94,15.93,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,130,0.723,27,16,13.94,9.33,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0084,clip_014,travel_storytelling,Instagram Reels,en,ja,Japanese,180,141,0.784,27,17,13.94,10.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,es,Spanish,174,199,1.143,27,28,12.74,15.62,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,de,German,174,216,1.242,27,27,12.74,16.95,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,fr,French,174,208,1.194,27,30,12.74,16.33,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,pt,Portuguese,174,208,1.194,27,29,12.74,16.33,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,132,0.76,27,16,12.74,10.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0085,clip_015,creator_education,YouTube long-form,en,ja,Japanese,174,135,0.774,27,16,12.74,10.6,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,es,Spanish,210,238,1.133,33,36,17.94,13.27,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,de,German,210,257,1.223,33,35,17.94,14.33,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,fr,French,210,260,1.237,33,35,17.94,14.49,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,249,1.185,33,36,17.94,13.88,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,149,0.71,33,20,17.94,8.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0086,clip_015,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,153,0.73,33,21,17.94,8.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,es,Spanish,224,248,1.108,34,37,19.63,12.63,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,de,German,224,293,1.306,34,35,19.63,14.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,fr,French,224,293,1.309,34,38,19.63,14.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,pt,Portuguese,224,276,1.233,34,37,19.63,14.06,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,157,0.703,34,20,19.63,8.0,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0087,clip_015,ecommerce_demo,TikTok,en,ja,Japanese,224,169,0.755,34,21,19.63,8.61,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,es,Spanish,189,234,1.238,28,30,16.59,14.1,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,de,German,189,244,1.292,28,28,16.59,14.71,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,fr,French,189,246,1.299,28,31,16.59,14.83,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,238,1.26,28,31,16.59,14.35,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,136,0.721,28,17,16.59,8.2,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0088,clip_015,product_tutorial,Webinar excerpt,en,ja,Japanese,189,147,0.777,28,16,16.59,8.86,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,es,Spanish,182,215,1.184,28,31,14.56,14.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,de,German,182,252,1.387,28,28,14.56,17.31,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,fr,French,182,233,1.28,28,31,14.56,16.0,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,pt,Portuguese,182,226,1.241,28,29,14.56,15.52,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,zh,Chinese (Simplified),182,139,0.765,28,16,14.56,9.55,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0089,clip_015,customer_support,Help center video,en,ja,Japanese,182,140,0.768,28,16,14.56,9.62,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,es,Spanish,201,220,1.093,31,35,16.67,13.2,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,de,German,201,250,1.244,31,32,16.67,15.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,fr,French,201,237,1.181,31,33,16.67,14.22,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,234,1.162,31,33,16.67,14.04,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,130,0.647,31,19,16.67,7.8,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0090,clip_015,travel_storytelling,Instagram Reels,en,ja,Japanese,201,146,0.726,31,19,16.67,8.76,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,es,Spanish,189,216,1.141,28,32,13.32,16.22,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,de,German,189,243,1.288,28,29,13.32,18.24,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,fr,French,189,226,1.195,28,31,13.32,16.97,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,pt,Portuguese,189,218,1.152,28,30,13.32,16.37,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,130,0.687,28,15,13.32,9.76,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0091,clip_016,creator_education,YouTube long-form,en,ja,Japanese,189,142,0.751,28,17,13.32,10.66,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,es,Spanish,189,215,1.135,29,32,13.53,15.89,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,de,German,189,253,1.34,29,31,13.53,18.7,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,fr,French,189,218,1.151,29,32,13.53,16.11,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,230,1.216,29,32,13.53,17.0,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,130,0.69,29,17,13.53,9.61,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0092,clip_016,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,142,0.752,29,18,13.53,10.5,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,es,Spanish,209,234,1.12,33,37,19.32,12.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,de,German,209,286,1.367,33,35,19.32,14.8,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,fr,French,209,260,1.246,33,37,19.32,13.46,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,pt,Portuguese,209,258,1.234,33,36,19.32,13.35,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,156,0.746,33,19,19.32,8.07,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0093,clip_016,ecommerce_demo,TikTok,en,ja,Japanese,209,168,0.806,33,19,19.32,8.7,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,es,Spanish,210,255,1.213,32,35,18.21,14.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,de,German,210,266,1.268,32,34,18.21,14.61,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,fr,French,210,271,1.289,32,35,18.21,14.88,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,266,1.266,32,36,18.21,14.61,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,145,0.69,32,17,18.21,7.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0094,clip_016,product_tutorial,Webinar excerpt,en,ja,Japanese,210,172,0.82,32,19,18.21,9.45,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,es,Spanish,197,226,1.147,29,32,16.03,14.1,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,de,German,197,266,1.35,29,31,16.03,16.59,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,fr,French,197,247,1.253,29,32,16.03,15.41,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,pt,Portuguese,197,248,1.259,29,32,16.03,15.47,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,zh,Chinese (Simplified),197,141,0.717,29,17,16.03,8.8,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0095,clip_016,customer_support,Help center video,en,ja,Japanese,197,146,0.741,29,18,16.03,9.11,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,es,Spanish,180,212,1.179,27,29,12.34,17.18,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,de,German,180,234,1.298,27,28,12.34,18.96,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,fr,French,180,217,1.206,27,30,12.34,17.59,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,205,1.141,27,30,12.34,16.61,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,125,0.695,27,16,12.34,10.13,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0096,clip_016,travel_storytelling,Instagram Reels,en,ja,Japanese,180,142,0.789,27,16,12.34,11.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,es,Spanish,174,209,1.202,27,29,12.39,16.87,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,de,German,174,232,1.333,27,27,12.39,18.72,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,fr,French,174,217,1.245,27,29,12.39,17.51,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,pt,Portuguese,174,200,1.149,27,28,12.39,16.14,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,119,0.684,27,15,12.39,9.6,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0097,clip_017,creator_education,YouTube long-form,en,ja,Japanese,174,136,0.782,27,17,12.39,10.98,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,es,Spanish,210,236,1.124,33,36,17.19,13.73,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,de,German,210,261,1.241,33,34,17.19,15.18,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,fr,French,210,245,1.168,33,36,17.19,14.25,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,239,1.138,33,37,17.19,13.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,154,0.735,33,20,17.19,8.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0098,clip_017,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,152,0.722,33,21,17.19,8.84,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,es,Spanish,224,270,1.205,34,37,16.01,16.86,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,de,German,224,279,1.244,34,35,16.01,17.43,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,fr,French,224,264,1.179,34,38,16.01,16.49,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,pt,Portuguese,224,280,1.248,34,36,16.01,17.49,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,164,0.732,34,18,16.01,10.24,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0099,clip_017,ecommerce_demo,TikTok,en,ja,Japanese,224,173,0.772,34,20,16.01,10.81,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,es,Spanish,189,232,1.228,28,30,17.55,13.22,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,de,German,189,243,1.285,28,29,17.55,13.85,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,fr,French,189,243,1.286,28,31,17.55,13.85,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,227,1.199,28,29,17.55,12.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,135,0.716,28,15,17.55,7.69,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0100,clip_017,product_tutorial,Webinar excerpt,en,ja,Japanese,189,152,0.804,28,18,17.55,8.66,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,es,Spanish,182,207,1.136,28,31,17.25,12.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,de,German,182,228,1.252,28,28,17.25,13.22,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,fr,French,182,240,1.316,28,30,17.25,13.91,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,pt,Portuguese,182,212,1.164,28,31,17.25,12.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,zh,Chinese (Simplified),182,129,0.707,28,17,17.25,7.48,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0101,clip_017,customer_support,Help center video,en,ja,Japanese,182,144,0.79,28,16,17.25,8.35,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,es,Spanish,201,232,1.156,31,35,13.98,16.6,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,de,German,201,271,1.346,31,32,13.98,19.38,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,fr,French,201,237,1.181,31,35,13.98,16.95,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,225,1.117,31,34,13.98,16.09,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,132,0.656,31,17,13.98,9.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0102,clip_017,travel_storytelling,Instagram Reels,en,ja,Japanese,201,153,0.762,31,20,13.98,10.94,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,es,Spanish,189,218,1.155,28,30,17.15,12.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,de,German,189,253,1.338,28,29,17.15,14.75,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,fr,French,189,237,1.253,28,31,17.15,13.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,pt,Portuguese,189,232,1.228,28,30,17.15,13.53,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,131,0.693,28,17,17.15,7.64,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0103,clip_018,creator_education,YouTube long-form,en,ja,Japanese,189,142,0.749,28,17,17.15,8.28,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,es,Spanish,189,213,1.126,29,31,13.5,15.78,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,de,German,189,246,1.302,29,31,13.5,18.22,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,fr,French,189,239,1.263,29,31,13.5,17.7,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,209,1.106,29,32,13.5,15.48,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,134,0.708,29,15,13.5,9.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0104,clip_018,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,134,0.707,29,18,13.5,9.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,es,Spanish,209,236,1.131,33,35,14.52,16.25,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,de,German,209,256,1.224,33,35,14.52,17.63,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,fr,French,209,264,1.264,33,35,14.52,18.18,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,pt,Portuguese,209,258,1.233,33,36,14.52,17.77,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,145,0.695,33,18,14.52,9.99,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0105,clip_018,ecommerce_demo,TikTok,en,ja,Japanese,209,161,0.772,33,21,14.52,11.09,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,es,Spanish,210,246,1.17,32,36,17.25,14.26,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,de,German,210,297,1.416,32,33,17.25,17.22,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,fr,French,210,276,1.314,32,34,17.25,16.0,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,266,1.268,32,35,17.25,15.42,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,150,0.714,32,19,17.25,8.7,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0106,clip_018,product_tutorial,Webinar excerpt,en,ja,Japanese,210,156,0.744,32,18,17.25,9.04,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,es,Spanish,197,242,1.229,29,33,16.73,14.47,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,de,German,197,261,1.327,29,29,16.73,15.6,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,fr,French,197,239,1.214,29,33,16.73,14.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,pt,Portuguese,197,236,1.199,29,32,16.73,14.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,zh,Chinese (Simplified),197,143,0.726,29,17,16.73,8.55,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0107,clip_018,customer_support,Help center video,en,ja,Japanese,197,147,0.744,29,17,16.73,8.79,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,es,Spanish,180,195,1.085,27,29,17.33,11.25,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,de,German,180,226,1.255,27,27,17.33,13.04,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,fr,French,180,218,1.209,27,31,17.33,12.58,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,205,1.137,27,28,17.33,11.83,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,119,0.662,27,16,17.33,6.87,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0108,clip_018,travel_storytelling,Instagram Reels,en,ja,Japanese,180,138,0.766,27,16,17.33,7.96,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,es,Spanish,174,211,1.21,27,30,16.82,12.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,de,German,174,230,1.321,27,27,16.82,13.67,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,fr,French,174,221,1.27,27,29,16.82,13.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,pt,Portuguese,174,219,1.258,27,29,16.82,13.02,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,125,0.717,27,15,16.82,7.43,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0109,clip_019,creator_education,YouTube long-form,en,ja,Japanese,174,131,0.752,27,16,16.82,7.79,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,es,Spanish,210,226,1.074,33,36,14.44,15.65,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,de,German,210,254,1.209,33,33,14.44,17.59,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,fr,French,210,250,1.192,33,37,14.44,17.31,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,238,1.135,33,37,14.44,16.48,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,151,0.721,33,20,14.44,10.46,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0110,clip_019,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,146,0.697,33,21,14.44,10.11,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,es,Spanish,224,258,1.153,34,36,15.77,16.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,de,German,224,307,1.372,34,34,15.77,19.47,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,fr,French,224,262,1.171,34,37,15.77,16.61,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,pt,Portuguese,224,272,1.216,34,36,15.77,17.25,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,151,0.676,34,20,15.77,9.58,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0111,clip_019,ecommerce_demo,TikTok,en,ja,Japanese,224,175,0.782,34,21,15.77,11.1,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,es,Spanish,189,215,1.139,28,31,17.66,12.17,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,de,German,189,256,1.354,28,30,17.66,14.5,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,fr,French,189,231,1.224,28,30,17.66,13.08,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,240,1.271,28,31,17.66,13.59,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,134,0.71,28,15,17.66,7.59,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0112,clip_019,product_tutorial,Webinar excerpt,en,ja,Japanese,189,144,0.764,28,18,17.66,8.15,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,es,Spanish,182,212,1.166,28,31,15.33,13.83,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,de,German,182,252,1.382,28,30,15.33,16.44,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,fr,French,182,242,1.33,28,31,15.33,15.79,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,pt,Portuguese,182,219,1.205,28,31,15.33,14.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,zh,Chinese (Simplified),182,133,0.73,28,17,15.33,8.68,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0113,clip_019,customer_support,Help center video,en,ja,Japanese,182,144,0.79,28,16,15.33,9.39,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,es,Spanish,201,218,1.085,31,33,15.14,14.4,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,de,German,201,248,1.232,31,31,15.14,16.38,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,fr,French,201,238,1.182,31,34,15.14,15.72,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,234,1.162,31,33,15.14,15.46,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,133,0.663,31,18,15.14,8.78,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0114,clip_019,travel_storytelling,Instagram Reels,en,ja,Japanese,201,152,0.755,31,19,15.14,10.04,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,es,Spanish,189,222,1.176,28,32,15.95,13.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,de,German,189,253,1.338,28,28,15.95,15.86,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,fr,French,189,241,1.274,28,32,15.95,15.11,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,pt,Portuguese,189,226,1.194,28,30,15.95,14.17,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,133,0.703,28,15,15.95,8.34,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0115,clip_020,creator_education,YouTube long-form,en,ja,Japanese,189,143,0.754,28,18,15.95,8.97,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,es,Spanish,189,212,1.122,29,32,18.37,11.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,de,German,189,226,1.194,29,29,18.37,12.3,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,fr,French,189,239,1.266,29,32,18.37,13.01,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,211,1.117,29,31,18.37,11.49,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,129,0.68,29,16,18.37,7.02,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0116,clip_020,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,138,0.728,29,18,18.37,7.51,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,es,Spanish,209,249,1.193,33,36,14.41,17.28,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,de,German,209,273,1.304,33,35,14.41,18.95,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,fr,French,209,259,1.238,33,37,14.41,17.97,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,pt,Portuguese,209,255,1.219,33,37,14.41,17.7,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,148,0.707,33,20,14.41,10.27,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0117,clip_020,ecommerce_demo,TikTok,en,ja,Japanese,209,150,0.718,33,19,14.41,10.41,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,es,Spanish,210,239,1.137,32,34,16.5,14.48,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,de,German,210,288,1.371,32,32,16.5,17.45,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,fr,French,210,257,1.224,32,35,16.5,15.58,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,255,1.213,32,36,16.5,15.45,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,147,0.7,32,19,16.5,8.91,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0118,clip_020,product_tutorial,Webinar excerpt,en,ja,Japanese,210,165,0.787,32,19,16.5,10.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,es,Spanish,197,240,1.218,29,31,17.15,13.99,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,de,German,197,257,1.303,29,30,17.15,14.99,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,fr,French,197,259,1.315,29,32,17.15,15.1,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,pt,Portuguese,197,230,1.167,29,32,17.15,13.41,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,zh,Chinese (Simplified),197,144,0.731,29,17,17.15,8.4,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0119,clip_020,customer_support,Help center video,en,ja,Japanese,197,157,0.795,29,17,17.15,9.15,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,es,Spanish,180,197,1.096,27,29,12.55,15.7,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,de,German,180,222,1.235,27,27,12.55,17.69,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,fr,French,180,218,1.212,27,31,12.55,17.37,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,211,1.173,27,30,12.55,16.81,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,134,0.744,27,15,12.55,10.68,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0120,clip_020,travel_storytelling,Instagram Reels,en,ja,Japanese,180,137,0.759,27,16,12.55,10.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,es,Spanish,174,197,1.133,27,29,14.78,13.33,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,de,German,174,239,1.373,27,27,14.78,16.17,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,fr,French,174,211,1.212,27,30,14.78,14.28,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,pt,Portuguese,174,212,1.218,27,30,14.78,14.34,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,125,0.719,27,15,14.78,8.46,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0121,clip_021,creator_education,YouTube long-form,en,ja,Japanese,174,132,0.761,27,17,14.78,8.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,es,Spanish,210,248,1.182,33,36,14.22,17.44,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,de,German,210,270,1.284,33,33,14.22,18.99,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,fr,French,210,247,1.178,33,37,14.22,17.37,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,257,1.222,33,36,14.22,18.07,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,148,0.703,33,20,14.22,10.41,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0122,clip_021,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,151,0.718,33,20,14.22,10.62,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,es,Spanish,224,260,1.161,34,37,16.83,15.45,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,de,German,224,300,1.341,34,34,16.83,17.83,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,fr,French,224,281,1.253,34,38,16.83,16.7,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,pt,Portuguese,224,263,1.173,34,37,16.83,15.63,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,154,0.688,34,18,16.83,9.15,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0123,clip_021,ecommerce_demo,TikTok,en,ja,Japanese,224,179,0.797,34,21,16.83,10.64,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,es,Spanish,189,223,1.179,28,31,13.06,17.08,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,de,German,189,264,1.397,28,29,13.06,20.21,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,fr,French,189,232,1.228,28,30,13.06,17.76,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,226,1.196,28,29,13.06,17.3,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,137,0.725,28,17,13.06,10.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0124,clip_021,product_tutorial,Webinar excerpt,en,ja,Japanese,189,155,0.819,28,18,13.06,11.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,es,Spanish,182,219,1.206,28,31,15.3,14.31,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,de,German,182,254,1.394,28,28,15.3,16.6,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,fr,French,182,218,1.198,28,30,15.3,14.25,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,pt,Portuguese,182,220,1.209,28,31,15.3,14.38,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,zh,Chinese (Simplified),182,126,0.693,28,15,15.3,8.24,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0125,clip_021,customer_support,Help center video,en,ja,Japanese,182,138,0.757,28,18,15.3,9.02,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,es,Spanish,201,231,1.148,31,34,15.47,14.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,de,German,201,254,1.266,31,33,15.47,16.42,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,fr,French,201,250,1.243,31,34,15.47,16.16,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,230,1.145,31,33,15.47,14.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,139,0.692,31,16,15.47,8.99,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0126,clip_021,travel_storytelling,Instagram Reels,en,ja,Japanese,201,148,0.737,31,20,15.47,9.57,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,es,Spanish,189,210,1.11,28,32,13.73,15.29,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,de,German,189,244,1.291,28,28,13.73,17.77,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,fr,French,189,228,1.205,28,31,13.73,16.61,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,pt,Portuguese,189,230,1.219,28,30,13.73,16.75,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,125,0.664,28,16,13.73,9.1,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0127,clip_022,creator_education,YouTube long-form,en,ja,Japanese,189,149,0.788,28,17,13.73,10.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,es,Spanish,189,220,1.166,29,32,14.82,14.84,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,de,German,189,227,1.202,29,30,14.82,15.32,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,fr,French,189,215,1.137,29,31,14.82,14.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,223,1.18,29,32,14.82,15.05,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,125,0.662,29,16,14.82,8.43,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0128,clip_022,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,147,0.776,29,18,14.82,9.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,es,Spanish,209,243,1.163,33,36,16.15,15.05,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,de,German,209,285,1.365,33,35,16.15,17.65,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,fr,French,209,270,1.29,33,36,16.15,16.72,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,pt,Portuguese,209,246,1.175,33,36,16.15,15.23,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,143,0.685,33,19,16.15,8.85,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0129,clip_022,ecommerce_demo,TikTok,en,ja,Japanese,209,151,0.723,33,20,16.15,9.35,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,es,Spanish,210,263,1.254,32,35,16.1,16.34,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,de,German,210,297,1.416,32,33,16.1,18.45,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,fr,French,210,271,1.291,32,35,16.1,16.83,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,260,1.238,32,35,16.1,16.15,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,152,0.725,32,17,16.1,9.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0130,clip_022,product_tutorial,Webinar excerpt,en,ja,Japanese,210,167,0.796,32,19,16.1,10.37,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,es,Spanish,197,234,1.186,29,31,13.46,17.38,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,de,German,197,269,1.367,29,30,13.46,19.99,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,fr,French,197,256,1.301,29,32,13.46,19.02,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,pt,Portuguese,197,236,1.196,29,32,13.46,17.53,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,zh,Chinese (Simplified),197,141,0.715,29,16,13.46,10.48,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0131,clip_022,customer_support,Help center video,en,ja,Japanese,197,148,0.752,29,18,13.46,11.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,es,Spanish,180,204,1.133,27,30,12.49,16.33,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,de,German,180,239,1.327,27,27,12.49,19.14,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,fr,French,180,230,1.28,27,29,12.49,18.41,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,212,1.175,27,29,12.49,16.97,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,120,0.665,27,15,12.49,9.61,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0132,clip_022,travel_storytelling,Instagram Reels,en,ja,Japanese,180,131,0.73,27,15,12.49,10.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,es,Spanish,174,199,1.144,27,29,14.16,14.05,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,de,German,174,229,1.314,27,28,14.16,16.17,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,fr,French,174,211,1.211,27,31,14.16,14.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,pt,Portuguese,174,201,1.157,27,28,14.16,14.19,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,127,0.732,27,16,14.16,8.97,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0133,clip_023,creator_education,YouTube long-form,en,ja,Japanese,174,139,0.799,27,17,14.16,9.82,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,es,Spanish,210,242,1.152,33,35,17.91,13.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,de,German,210,256,1.218,33,34,17.91,14.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,fr,French,210,258,1.227,33,37,17.91,14.41,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,240,1.144,33,37,17.91,13.4,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,145,0.69,33,20,17.91,8.1,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0134,clip_023,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,156,0.745,33,20,17.91,8.71,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,es,Spanish,224,264,1.179,34,38,16.18,16.32,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,de,German,224,301,1.345,34,36,16.18,18.6,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,fr,French,224,280,1.249,34,37,16.18,17.31,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,pt,Portuguese,224,281,1.254,34,37,16.18,17.37,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,154,0.687,34,20,16.18,9.52,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0135,clip_023,ecommerce_demo,TikTok,en,ja,Japanese,224,179,0.797,34,20,16.18,11.06,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,es,Spanish,189,226,1.195,28,30,14.96,15.11,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,de,German,189,250,1.324,28,29,14.96,16.71,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,fr,French,189,235,1.242,28,31,14.96,15.71,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,232,1.229,28,31,14.96,15.51,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,133,0.705,28,16,14.96,8.89,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0136,clip_023,product_tutorial,Webinar excerpt,en,ja,Japanese,189,141,0.747,28,17,14.96,9.43,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,es,Spanish,182,221,1.213,28,30,15.67,14.1,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,de,German,182,235,1.291,28,29,15.67,15.0,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,fr,French,182,230,1.262,28,30,15.67,14.68,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,pt,Portuguese,182,213,1.17,28,29,15.67,13.59,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,zh,Chinese (Simplified),182,123,0.678,28,16,15.67,7.85,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0137,clip_023,customer_support,Help center video,en,ja,Japanese,182,139,0.763,28,18,15.67,8.87,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,es,Spanish,201,225,1.118,31,33,17.08,13.17,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,de,German,201,271,1.35,31,33,17.08,15.87,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,fr,French,201,239,1.188,31,34,17.08,13.99,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,238,1.182,31,34,17.08,13.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,139,0.694,31,18,17.08,8.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0138,clip_023,travel_storytelling,Instagram Reels,en,ja,Japanese,201,158,0.785,31,18,17.08,9.25,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,es,Spanish,189,213,1.127,28,31,16.69,12.76,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,de,German,189,245,1.294,28,29,16.69,14.68,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,fr,French,189,246,1.3,28,31,16.69,14.74,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,pt,Portuguese,189,226,1.196,28,29,16.69,13.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,128,0.679,28,16,16.69,7.67,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0139,clip_024,creator_education,YouTube long-form,en,ja,Japanese,189,151,0.799,28,17,16.69,9.05,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,es,Spanish,189,222,1.176,29,31,16.57,13.4,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,de,German,189,227,1.203,29,29,16.57,13.7,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,fr,French,189,218,1.152,29,33,16.57,13.16,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,226,1.194,29,31,16.57,13.64,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,124,0.654,29,17,16.57,7.48,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0140,clip_024,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,148,0.781,29,19,16.57,8.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,es,Spanish,209,233,1.113,33,37,16.84,13.84,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,de,German,209,260,1.246,33,34,16.84,15.44,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,fr,French,209,260,1.245,33,35,16.84,15.44,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,pt,Portuguese,209,241,1.151,33,36,16.84,14.31,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,147,0.701,33,18,16.84,8.73,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0141,clip_024,ecommerce_demo,TikTok,en,ja,Japanese,209,159,0.761,33,19,16.84,9.44,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,es,Spanish,210,243,1.159,32,35,17.55,13.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,de,German,210,286,1.364,32,33,17.55,16.3,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,fr,French,210,268,1.278,32,35,17.55,15.27,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,260,1.236,32,34,17.55,14.81,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,147,0.7,32,19,17.55,8.38,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0142,clip_024,product_tutorial,Webinar excerpt,en,ja,Japanese,210,166,0.791,32,20,17.55,9.46,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,es,Spanish,197,223,1.134,29,32,18.33,12.17,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,de,German,197,252,1.279,29,31,18.33,13.75,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,fr,French,197,241,1.221,29,31,18.33,13.15,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,pt,Portuguese,197,237,1.204,29,31,18.33,12.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,zh,Chinese (Simplified),197,138,0.703,29,16,18.33,7.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0143,clip_024,customer_support,Help center video,en,ja,Japanese,197,145,0.737,29,18,18.33,7.91,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,es,Spanish,180,206,1.145,27,30,12.59,16.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,de,German,180,218,1.211,27,28,12.59,17.32,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,fr,French,180,210,1.166,27,31,12.59,16.68,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,210,1.166,27,29,12.59,16.68,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,120,0.664,27,15,12.59,9.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0144,clip_024,travel_storytelling,Instagram Reels,en,ja,Japanese,180,140,0.775,27,16,12.59,11.12,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,es,Spanish,174,211,1.21,27,29,14.95,14.11,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,de,German,174,225,1.293,27,28,14.95,15.05,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,fr,French,174,209,1.203,27,30,14.95,13.98,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,pt,Portuguese,174,200,1.15,27,29,14.95,13.38,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,118,0.679,27,16,14.95,7.89,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0145,clip_025,creator_education,YouTube long-form,en,ja,Japanese,174,131,0.752,27,16,14.95,8.76,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,es,Spanish,210,230,1.096,33,35,14.49,15.87,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,de,German,210,272,1.296,33,35,14.49,18.77,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,fr,French,210,253,1.205,33,36,14.49,17.46,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,239,1.139,33,36,14.49,16.49,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,141,0.673,33,18,14.49,9.73,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0146,clip_025,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,148,0.703,33,20,14.49,10.21,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,es,Spanish,224,260,1.16,34,36,16.72,15.55,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,de,German,224,298,1.332,34,34,16.72,17.82,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,fr,French,224,264,1.179,34,37,16.72,15.79,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,pt,Portuguese,224,266,1.187,34,36,16.72,15.91,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,160,0.713,34,18,16.72,9.57,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0147,clip_025,ecommerce_demo,TikTok,en,ja,Japanese,224,174,0.777,34,22,16.72,10.41,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,es,Spanish,189,216,1.141,28,31,12.92,16.72,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,de,German,189,255,1.351,28,29,12.92,19.74,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,fr,French,189,252,1.331,28,30,12.92,19.5,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,237,1.252,28,29,12.92,18.34,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,140,0.739,28,16,12.92,10.84,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0148,clip_025,product_tutorial,Webinar excerpt,en,ja,Japanese,189,140,0.739,28,18,12.92,10.84,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,es,Spanish,182,218,1.198,28,30,13.57,16.06,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,de,German,182,235,1.293,28,30,13.57,17.32,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,fr,French,182,239,1.311,28,30,13.57,17.61,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,pt,Portuguese,182,221,1.212,28,30,13.57,16.29,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,zh,Chinese (Simplified),182,132,0.726,28,15,13.57,9.73,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0149,clip_025,customer_support,Help center video,en,ja,Japanese,182,145,0.798,28,18,13.57,10.69,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,es,Spanish,201,220,1.093,31,33,13.82,15.92,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,de,German,201,272,1.352,31,31,13.82,19.68,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,fr,French,201,238,1.186,31,34,13.82,17.22,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,247,1.229,31,34,13.82,17.87,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,132,0.656,31,17,13.82,9.55,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0150,clip_025,travel_storytelling,Instagram Reels,en,ja,Japanese,201,148,0.737,31,19,13.82,10.71,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,es,Spanish,189,225,1.188,28,30,15.25,14.75,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,de,German,189,242,1.282,28,28,15.25,15.87,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,fr,French,189,242,1.282,28,31,15.25,15.87,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,pt,Portuguese,189,235,1.245,28,31,15.25,15.41,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,140,0.739,28,16,15.25,9.18,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0151,clip_026,creator_education,YouTube long-form,en,ja,Japanese,189,149,0.788,28,18,15.25,9.77,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,es,Spanish,189,208,1.103,29,31,14.0,14.86,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,de,German,189,231,1.221,29,29,14.0,16.5,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,fr,French,189,238,1.261,29,32,14.0,17.0,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,216,1.143,29,31,14.0,15.43,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,125,0.66,29,16,14.0,8.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0152,clip_026,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,135,0.714,29,18,14.0,9.64,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,es,Spanish,209,231,1.106,33,35,16.02,14.42,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,de,German,209,282,1.349,33,33,16.02,17.6,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,fr,French,209,271,1.295,33,36,16.02,16.92,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,pt,Portuguese,209,240,1.15,33,35,16.02,14.98,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,152,0.725,33,19,16.02,9.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0153,clip_026,ecommerce_demo,TikTok,en,ja,Japanese,209,152,0.727,33,20,16.02,9.49,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,es,Spanish,210,260,1.237,32,34,20.19,12.88,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,de,German,210,265,1.263,32,33,20.19,13.13,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,fr,French,210,279,1.328,32,35,20.19,13.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,266,1.268,32,33,20.19,13.17,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,151,0.72,32,19,20.19,7.48,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0154,clip_026,product_tutorial,Webinar excerpt,en,ja,Japanese,210,170,0.81,32,21,20.19,8.42,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,es,Spanish,197,236,1.196,29,31,13.55,17.42,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,de,German,197,265,1.347,29,30,13.55,19.56,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,fr,French,197,241,1.221,29,31,13.55,17.79,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,pt,Portuguese,197,233,1.183,29,31,13.55,17.2,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,zh,Chinese (Simplified),197,141,0.715,29,16,13.55,10.41,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0155,clip_026,customer_support,Help center video,en,ja,Japanese,197,151,0.766,29,18,13.55,11.14,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,es,Spanish,180,202,1.121,27,30,13.15,15.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,de,German,180,226,1.258,27,29,13.15,17.19,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,fr,French,180,212,1.176,27,29,13.15,16.12,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,220,1.224,27,30,13.15,16.73,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,119,0.663,27,15,13.15,9.05,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0156,clip_026,travel_storytelling,Instagram Reels,en,ja,Japanese,180,142,0.791,27,16,13.15,10.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,es,Spanish,174,210,1.205,27,29,16.42,12.79,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,de,German,174,215,1.234,27,28,16.42,13.09,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,fr,French,174,217,1.248,27,31,16.42,13.22,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,pt,Portuguese,174,202,1.161,27,30,16.42,12.3,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,124,0.713,27,15,16.42,7.55,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0157,clip_027,creator_education,YouTube long-form,en,ja,Japanese,174,126,0.724,27,17,16.42,7.67,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,es,Spanish,210,240,1.144,33,35,15.65,15.34,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,de,German,210,278,1.323,33,33,15.65,17.76,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,fr,French,210,260,1.237,33,36,15.65,16.61,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,235,1.12,33,35,15.65,15.02,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,148,0.705,33,19,15.65,9.46,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0158,clip_027,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,154,0.733,33,21,15.65,9.84,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,es,Spanish,224,267,1.194,34,36,17.01,15.7,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,de,German,224,286,1.275,34,36,17.01,16.81,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,fr,French,224,292,1.302,34,38,17.01,17.17,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,pt,Portuguese,224,260,1.159,34,36,17.01,15.29,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,151,0.672,34,20,17.01,8.88,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0159,clip_027,ecommerce_demo,TikTok,en,ja,Japanese,224,168,0.752,34,20,17.01,9.88,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,es,Spanish,189,233,1.232,28,30,12.91,18.05,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,de,German,189,247,1.307,28,30,12.91,19.13,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,fr,French,189,230,1.215,28,31,12.91,17.82,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,227,1.202,28,29,12.91,17.58,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,133,0.702,28,17,12.91,10.3,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0160,clip_027,product_tutorial,Webinar excerpt,en,ja,Japanese,189,153,0.81,28,17,12.91,11.85,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,es,Spanish,182,210,1.152,28,32,14.52,14.46,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,de,German,182,240,1.316,28,30,14.52,16.53,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,fr,French,182,223,1.225,28,30,14.52,15.36,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,pt,Portuguese,182,233,1.278,28,30,14.52,16.05,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,zh,Chinese (Simplified),182,128,0.703,28,17,14.52,8.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0161,clip_027,customer_support,Help center video,en,ja,Japanese,182,137,0.753,28,17,14.52,9.44,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,es,Spanish,201,229,1.14,31,33,18.96,12.08,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,de,German,201,245,1.22,31,31,18.96,12.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,fr,French,201,251,1.251,31,35,18.96,13.24,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,227,1.127,31,34,18.96,11.97,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,141,0.703,31,19,18.96,7.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0162,clip_027,travel_storytelling,Instagram Reels,en,ja,Japanese,201,155,0.772,31,20,18.96,8.18,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,es,Spanish,189,225,1.19,28,30,15.2,14.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,de,German,189,253,1.341,28,28,15.2,16.64,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,fr,French,189,241,1.273,28,31,15.2,15.86,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,pt,Portuguese,189,222,1.176,28,30,15.2,14.61,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,132,0.699,28,15,15.2,8.68,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0163,clip_028,creator_education,YouTube long-form,en,ja,Japanese,189,141,0.748,28,18,15.2,9.28,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,es,Spanish,189,221,1.167,29,32,15.04,14.69,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,de,German,189,247,1.306,29,31,15.04,16.42,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,fr,French,189,223,1.178,29,31,15.04,14.83,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,215,1.14,29,32,15.04,14.3,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,134,0.707,29,16,15.04,8.91,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0164,clip_028,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,146,0.771,29,17,15.04,9.71,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,es,Spanish,209,241,1.153,33,37,16.42,14.68,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,de,German,209,257,1.23,33,33,16.42,15.65,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,fr,French,209,271,1.297,33,37,16.42,16.5,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,pt,Portuguese,209,248,1.187,33,35,16.42,15.1,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,152,0.727,33,19,16.42,9.26,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0165,clip_028,ecommerce_demo,TikTok,en,ja,Japanese,209,163,0.779,33,21,16.42,9.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,es,Spanish,210,239,1.138,32,35,17.07,14.0,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,de,German,210,284,1.352,32,34,17.07,16.64,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,fr,French,210,272,1.295,32,36,17.07,15.93,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,249,1.188,32,36,17.07,14.59,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,156,0.741,32,18,17.07,9.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0166,clip_028,product_tutorial,Webinar excerpt,en,ja,Japanese,210,171,0.815,32,20,17.07,10.02,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,es,Spanish,197,221,1.123,29,32,19.02,11.62,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,de,German,197,269,1.365,29,31,19.02,14.14,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,fr,French,197,243,1.235,29,31,19.02,12.78,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,pt,Portuguese,197,229,1.164,29,32,19.02,12.04,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,zh,Chinese (Simplified),197,138,0.702,29,15,19.02,7.26,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0167,clip_028,customer_support,Help center video,en,ja,Japanese,197,160,0.812,29,17,19.02,8.41,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,es,Spanish,180,199,1.103,27,30,14.8,13.45,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,de,German,180,221,1.227,27,28,14.8,14.93,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,fr,French,180,220,1.224,27,29,14.8,14.86,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,212,1.18,27,29,14.8,14.32,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,123,0.684,27,16,14.8,8.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0168,clip_028,travel_storytelling,Instagram Reels,en,ja,Japanese,180,141,0.783,27,17,14.8,9.53,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,es,Spanish,174,201,1.154,27,30,15.4,13.05,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,de,German,174,231,1.327,27,29,15.4,15.0,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,fr,French,174,206,1.184,27,31,15.4,13.38,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,pt,Portuguese,174,214,1.231,27,28,15.4,13.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,zh,Chinese (Simplified),174,119,0.682,27,15,15.4,7.73,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0169,clip_029,creator_education,YouTube long-form,en,ja,Japanese,174,130,0.748,27,16,15.4,8.44,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,es,Spanish,210,232,1.107,33,36,14.44,16.07,review,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,de,German,210,265,1.261,33,34,14.44,18.35,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,fr,French,210,265,1.261,33,37,14.44,18.35,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,pt,Portuguese,210,250,1.192,33,37,14.44,17.31,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),210,140,0.667,33,18,14.44,9.7,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0170,clip_029,short_form_marketing,YouTube Shorts,en,ja,Japanese,210,164,0.783,33,21,14.44,11.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,es,Spanish,224,266,1.189,34,38,19.15,13.89,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,de,German,224,308,1.374,34,35,19.15,16.08,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,fr,French,224,288,1.284,34,38,19.15,15.04,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,pt,Portuguese,224,275,1.226,34,37,19.15,14.36,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),224,157,0.702,34,19,19.15,8.2,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0171,clip_029,ecommerce_demo,TikTok,en,ja,Japanese,224,170,0.76,34,22,19.15,8.88,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,es,Spanish,189,233,1.232,28,31,12.9,18.06,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,de,German,189,256,1.357,28,29,12.9,19.84,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,fr,French,189,230,1.215,28,31,12.9,17.83,high_density,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,pt,Portuguese,189,244,1.29,28,29,12.9,18.91,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),189,141,0.746,28,15,12.9,10.93,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0172,clip_029,product_tutorial,Webinar excerpt,en,ja,Japanese,189,144,0.764,28,17,12.9,11.16,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,es,Spanish,182,214,1.174,28,31,15.4,13.9,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,de,German,182,228,1.251,28,29,15.4,14.81,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,fr,French,182,232,1.276,28,30,15.4,15.06,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,pt,Portuguese,182,220,1.208,28,30,15.4,14.29,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,zh,Chinese (Simplified),182,128,0.704,28,16,15.4,8.31,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0173,clip_029,customer_support,Help center video,en,ja,Japanese,182,144,0.791,28,18,15.4,9.35,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,es,Spanish,201,216,1.077,31,34,16.89,12.79,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,de,German,201,259,1.29,31,33,16.89,15.33,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,fr,French,201,244,1.212,31,33,16.89,14.45,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,pt,Portuguese,201,241,1.198,31,33,16.89,14.27,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),201,138,0.689,31,18,16.89,8.17,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0174,clip_029,travel_storytelling,Instagram Reels,en,ja,Japanese,201,143,0.712,31,19,16.89,8.47,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,es,Spanish,189,218,1.151,28,30,18.48,11.8,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,de,German,189,258,1.367,28,29,18.48,13.96,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,fr,French,189,231,1.223,28,31,18.48,12.5,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,pt,Portuguese,189,233,1.233,28,30,18.48,12.61,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,zh,Chinese (Simplified),189,125,0.664,28,16,18.48,6.76,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0175,clip_030,creator_education,YouTube long-form,en,ja,Japanese,189,142,0.751,28,17,18.48,7.68,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,es,Spanish,189,223,1.178,29,31,13.54,16.47,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,de,German,189,246,1.303,29,30,13.54,18.17,high_density,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,fr,French,189,221,1.171,29,33,13.54,16.32,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,pt,Portuguese,189,220,1.166,29,32,13.54,16.25,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,zh,Chinese (Simplified),189,139,0.737,29,17,13.54,10.27,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0176,clip_030,short_form_marketing,YouTube Shorts,en,ja,Japanese,189,146,0.773,29,17,13.54,10.78,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,es,Spanish,209,230,1.1,33,35,19.73,11.66,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,de,German,209,261,1.249,33,34,19.73,13.23,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,fr,French,209,267,1.279,33,37,19.73,13.53,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,pt,Portuguese,209,263,1.257,33,35,19.73,13.33,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,zh,Chinese (Simplified),209,145,0.696,33,18,19.73,7.35,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0177,clip_030,ecommerce_demo,TikTok,en,ja,Japanese,209,168,0.805,33,20,19.73,8.51,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,es,Spanish,210,254,1.211,32,35,15.47,16.42,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,de,German,210,266,1.268,32,34,15.47,17.19,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,fr,French,210,264,1.257,32,36,15.47,17.07,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,pt,Portuguese,210,257,1.224,32,33,15.47,16.61,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,zh,Chinese (Simplified),210,163,0.775,32,18,15.47,10.54,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0178,clip_030,product_tutorial,Webinar excerpt,en,ja,Japanese,210,169,0.803,32,20,15.47,10.92,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,es,Spanish,197,237,1.203,29,31,14.76,16.06,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,de,German,197,253,1.283,29,29,14.76,17.14,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,fr,French,197,258,1.308,29,32,14.76,17.48,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,pt,Portuguese,197,251,1.273,29,32,14.76,17.01,review,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,zh,Chinese (Simplified),197,145,0.734,29,17,14.76,9.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0179,clip_030,customer_support,Help center video,en,ja,Japanese,197,145,0.737,29,18,14.76,9.82,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,es,Spanish,180,197,1.096,27,29,14.08,13.99,comfortable,low,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,de,German,180,216,1.199,27,29,14.08,15.34,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,fr,French,180,221,1.225,27,31,14.08,15.7,review,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,pt,Portuguese,180,209,1.161,27,30,14.08,14.84,comfortable,medium,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,zh,Chinese (Simplified),180,119,0.661,27,16,14.08,8.45,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
+SEG0180,clip_030,travel_storytelling,Instagram Reels,en,ja,Japanese,180,130,0.722,27,16,14.08,9.23,comfortable,high,subtitle_length_ratio,internally_authored_demo_script
