@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "title": "Subtitle Expansion Ratios by Language",
+    "links": [
+      {
+        "href": "/",
+        "name": "Dataset"
+      },
+      {
+        "href": "https://aitranslatevideo.org/",
+        "name": "Project Source"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Subtitle Expansion Ratios by Language",
+    "description": "Segment-level subtitle length expansion measurements for multilingual video localization across six target languages."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "subtitle-expansion-ratios-by-language",
+  "title": "Subtitle Expansion Ratios by Language",
+  "description": "A benchmark-style CSV dataset with segment-level subtitle expansion measurements from internally authored English video-script segments into six target languages for multilingual video localization research and QA.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI Translate Video project context and source workflow",
+      "path": "https://aitranslatevideo.org/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "subtitle-expansion-ratios",
+      "path": "data/subtitle_expansion_ratios.csv",
+      "schema": "schema/subtitle_expansion_ratios.schema.json",
+      "format": "csv"
+    },
+    {
+      "name": "source-segment-catalog",
+      "path": "data/source_segment_catalog.csv",
+      "format": "csv"
+    },
+    {
+      "name": "language-summary",
+      "path": "data/language_summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "language-profile",
+      "path": "data/language_profile.csv",
+      "format": "csv"
+    },
+    {
+      "name": "data-dictionary",
+      "path": "data/DATA_DICTIONARY.csv",
+      "format": "csv"
+    }
+  ]
+}
