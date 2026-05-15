@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Subtitle Expansion Ratios by Language",
+  "type": "object",
+  "properties": {
+    "segment_id": {
+      "type": "string"
+    },
+    "clip_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "platform_context": {
+      "type": "string"
+    },
+    "source_language": {
+      "type": "string"
+    },
+    "target_language": {
+      "type": "string"
+    },
+    "target_language_name": {
+      "type": "string"
+    },
+    "source_char_count": {
+      "type": "integer"
+    },
+    "translated_char_count": {
+      "type": "integer"
+    },
+    "expansion_ratio": {
+      "type": "number"
+    },
+    "source_word_count": {
+      "type": "integer"
+    },
+    "translated_word_count_est": {
+      "type": "integer"
+    },
+    "source_duration_seconds": {
+      "type": "number"
+    },
+    "translated_chars_per_second": {
+      "type": "number"
+    },
+    "readability_band": {
+      "type": "string"
+    },
+    "timing_risk_band": {
+      "type": "string"
+    },
+    "measurement_type": {
+      "type": "string"
+    },
+    "rights_basis": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "segment_id",
+    "clip_id",
+    "domain",
+    "platform_context",
+    "source_language",
+    "target_language",
+    "source_char_count",
+    "translated_char_count",
+    "expansion_ratio",
+    "source_duration_seconds",
+    "rights_basis"
+  ]
+}
